@@ -1,7 +1,6 @@
 Welcome to the TestSerializeProject wiki!
   
-
-` [TestMethod]
+        [TestMethod]
         public void GetSerializeUser()
         {
             //Arrange
@@ -18,4 +17,4 @@ Welcome to the TestSerializeProject wiki!
             var actual = userRepository.GetSerializeUser(user);
             //Assert
             Assert.AreEqual(extended, actual);
-        }`
+        }
