@@ -1,4 +1,4 @@
- [TestMethod]
+        [TestMethod]
         public void GetSerializeUser()
         {
             //Arrange
